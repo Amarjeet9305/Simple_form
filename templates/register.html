@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admission Registration</title>
+</head>
+<body>
+
+<h2>Admission Registration Form</h2>
+
+<form method="POST" action="/register">
+    Name: <input type="text" name="name" required><br><br>
+    Email: <input type="email" name="email" required><br><br>
+    Phone: <input type="tel" name="phone" required><br><br>
+    Course: 
+    <select name="course" required>
+        <option value="" disabled selected>Select a course</option>
+        <option value="Computer Science">Computer Science</option>
+        <option value="Information Technology">Information Technology</option>
+        <option value="Business Administration">Business Administration</option>
+        <option value="Mechanical Engineering">Mechanical Engineering</option>
+    </select><br><br>
+
+    <button type="submit">Submit Admission</button>
+</form>
+
+</body>
+</html>
